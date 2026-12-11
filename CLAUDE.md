@@ -1,6 +1,6 @@
 # 院生ゼミ宮城スクールZ website
 
-Plain HTML/CSS/JS static site (no build step, no dependencies except Google Fonts) for a cram school with three campuses in southern Miyagi (船岡・角田・亘理), hosted on GitHub Pages from the repo root (`ismsz`, served under `/ismsz/` unless a custom domain is set).
+Plain HTML/CSS/JS static site (no build step, no dependencies except Google Fonts) for a cram school with three campuses in southern Miyagi (船岡・角田・亘理), hosted on GitHub Pages from the repo root (`insei`, served under `/insei/` unless a custom domain is set).
 `GEMINI.md` is a symlink to this file. Much content is still placeholder — run `python3 tools/site.py check` to see what remains.
 
 ## Ground rules
@@ -48,7 +48,7 @@ Most remaining placeholders are marked with inline `TODO` comments and listed by
 - **Email (`contact.html`):** keep the pre-filled `subject`/`body` query string on the CTA `mailto:` link (a Google Form snippet is commented right below it).
 - **Timetable (`timetable.html`):** markup rules are in the HTML comment above the tables (`#tt-{funaoka,kakuda,watari}` are linked from other pages). Keep class periods consistent with 授業時間の目安 and the course tables in `courses.html`.
 - **無料体験 & news:** 無料体験 appears across multiple pages (`grep -n 無料 *.html` to remove everywhere if not offered). News items on `index.html` use `<span class="tag">サンプル</span>` (not `.badge-sample`, so `site.py check` does not flag them).
-- **Public URL known:** add per-page absolute `og:url` and `og:image`. In `404.html`, add `<base href="/ismsz/">` (or `/` for a custom domain) before the layout block so missing nested paths (e.g. `/ismsz/campus/`) resolve relative URLs, and verify the `#main` skip link still works with `<base>`.
+- **Public URL known:** add per-page absolute `og:url` and `og:image`. In `404.html`, add `<base href="/insei/">` (or `/` for a custom domain) before the layout block so missing nested paths (e.g. `/insei/campus/`) resolve relative URLs, and verify the `#main` skip link still works with `<base>`.
 - **Adding a page:** copy an existing page, update per-page meta/content, add nav and footer links in `index.html`, then run `sync` and `check`.
 
 ## Checking visually

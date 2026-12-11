@@ -33,7 +33,7 @@ GitHub Pages での公開:
 
 1. リポジトリの **Settings → Pages** を開く
 2. **Source** を「Deploy from a branch」、**Branch** を `main` / `/ (root)` にして保存
-3. `https://<ユーザー名>.github.io/ismsz/` (独自ドメイン設定時はそのドメイン) で公開されます
+3. `https://<ユーザー名>.github.io/insei/` (独自ドメイン設定時はそのドメイン) で公開されます
 
 ## 公開前に差し替える箇所
 
@@ -48,7 +48,7 @@ python3 tools/site.py check
 - **実績 (`statistics.html` / `index.html`)**: 数値・学校名はすべてサンプルです。実データに差し替えたら `<p class="notice">` と各 `<span class="badge-sample">` を削除してください (延べ人数か実人数かを明記し、事実に基づく数値のみ掲載)。
 - **校舎情報・連絡先**: 電話番号は表示と `tel:` の数字をそろえてください (フッターは `index.html` で編集して `sync`)。外観の Google ストリートビュー (`<iframe class="streetview">`) は `index.html` と `campus.html` の2か所を同じ `src` にします。地図 (`<iframe class="map">`) の差し替え方法は `campus.html` 内のコメントを参照してください。
 - **コース・時間割・料金・お知らせ**: 小学生コース・料金・時間割・FAQ にある `◯` の空欄と、`index.html` のお知らせ (「サンプル」タグ) を実際の内容に更新してください。時間割の書き方は `timetable.html` 内のコメントを参照してください。
-- **公開URL確定後**: 各ページの `<head>` に `og:url` と `og:image` (絶対URL) を追加し、`404.html` の `<head>` には `<base href="/ismsz/">` (独自ドメインなら `/`) を追加してください。
+- **公開URL確定後**: 各ページの `<head>` に `og:url` と `og:image` (絶対URL) を追加し、`404.html` の `<head>` には `<base href="/insei/">` (独自ドメインなら `/`) を追加してください。
 
 ### 画像の差し替え
 
