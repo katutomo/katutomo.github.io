@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>時間割 | 院生ゼミ宮城スクールZ</title>
+<meta name="description" content="院生ゼミ宮城スクールZの時間割。船岡校・角田校・亘理校の小学生・中学生・高校生の授業時間の目安と週間時間割。">
+<meta name="theme-color" content="#183153">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="院生ゼミ宮城スクールZ">
+<meta property="og:title" content="時間割 | 院生ゼミ宮城スクールZ">
+<meta property="og:description" content="院生ゼミ宮城スクールZの時間割。船岡校・角田校・亘理校の小学生・中学生・高校生の授業時間の目安と週間時間割。">
+<meta property="og:locale" content="ja_JP">
+<!-- TODO: 公開URLが決まったら og:url と og:image (画像の絶対URL) を追加 -->
+<!-- layout:head:start (共通部分: index.html で編集 → python3 tools/site.py sync) -->
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;family=Shippori+Mincho:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="assets/js/main.js" defer></script>
+<!-- layout:head:end -->
+</head>
+<body>
+<!-- layout:header:start (共通部分: index.html で編集 → python3 tools/site.py sync) -->
+<a class="skip-link" href="#main">本文へスキップ</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.svg" alt="" width="44" height="44">
+      <span class="brand-text"><span class="brand-sub">院生ゼミ</span><span class="brand-main">宮城スクールZ</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bar"></span><span class="sr-only">メニューを開く</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="メインメニュー">
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="courses.html">コース</a></li>
+        <li><a href="timetable.html" aria-current="page">時間割</a></li>
+        <li><a href="statistics.html">実績</a></li>
+        <li><a href="campus.html">校舎案内</a></li>
+      </ul>
+      <a class="btn btn-accent btn-sm nav-cta" href="contact.html">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+<!-- layout:header:end -->
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="パンくずリスト"><ol><li><a href="index.html">ホーム</a></li><li aria-current="page">時間割</li></ol></nav>
+      <h1>時間割</h1>
+      <p class="page-lead">授業時間の目安と、校舎ごとの週間時間割です。部活動や学校行事との両立もご相談ください。</p>
+    </div>
+  </section>
+
+  <!-- ===== 授業時間 ===== -->
+  <section class="section">
+    <div class="container">
+      <header class="section-head">
+        <h2>授業時間の目安</h2>
+      </header>
+      <!-- TODO: 実際の時間に (小学生の行は ◯ を記入) -->
+      <div class="table-wrap">
+        <table class="table table-wide">
+          <thead><tr><th scope="col">区分</th><th scope="col">時間</th><th scope="col">対象</th><th scope="col">内容</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><span class="grade grade-el">小学生</span></th><td class="nowrap">◯◯:◯◯~◯◯:◯◯</td><td>小◯~小◯</td><td>授業 ◯◯分</td></tr>
+            <tr><th scope="row"><span class="grade grade-jh">中学生 A</span></th><td class="nowrap">17:30~19:00</td><td>中1・中2</td><td>授業 90分</td></tr>
+            <tr><th scope="row"><span class="grade grade-jh">中学生 B</span></th><td class="nowrap">19:10~20:40</td><td>中3</td><td>授業 90分</td></tr>
+            <tr><th scope="row"><span class="grade grade-hs">高校生</span></th><td class="nowrap">19:00~22:00</td><td>高1~高3</td><td>授業 + 個別演習</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 校舎別 週間時間割 =====
+       各校舎の表は <tbody> の <td> を編集してください。
+       行は 小学生 / 中学生 / 高校生 の3つで、<td> は日~土の7つです。各 <td> の前にある「月」などのコメントは曜日の目印です (表示されません)。
+       授業あり: <td><div class="slot slot-jh"><b>科目</b><span>時間</span></div></td>
+                  (slot-el = 小学生 / slot-jh = 中学生 / slot-hs = 高校生)
+                  同じ日に授業が複数ある場合は <div class="slot …">…</div> を続けて並べます。
+                  学年を分ける場合は <b>中1 数学</b> のように科目の前に学年を付けます。
+       授業なし: <td class="tt-none" aria-label="授業なし">-</td> -->
+  <section class="section section-alt">
+    <div class="container">
+      <header class="section-head">
+        <h2>校舎別 週間時間割</h2>
+        <p class="section-lead">定期テスト前・季節講習期間は特別時間割になります。</p>
+      </header>
+
+      <ul class="legend-chips" aria-label="凡例">
+        <li><i class="lc-el"></i>小学生</li>
+        <li><i class="lc-jh"></i>中学生</li>
+        <li><i class="lc-hs"></i>高校生</li>
+      </ul>
+
+      <div data-tabs>
+        <div class="tab-list" role="tablist" aria-label="校舎を選択">
+          <button class="tab" type="button" role="tab" id="tab-funaoka" aria-controls="tt-funaoka" aria-selected="true">船岡校</button>
+          <button class="tab" type="button" role="tab" id="tab-kakuda" aria-controls="tt-kakuda" aria-selected="false">角田校</button>
+          <button class="tab" type="button" role="tab" id="tab-watari" aria-controls="tt-watari" aria-selected="false">亘理校</button>
+        </div>
+
+        <!-- TODO: 船岡校の時間割 -->
+        <div class="tab-panel" id="tt-funaoka" role="tabpanel" aria-labelledby="tab-funaoka" tabindex="0">
+          <div class="tab-panel-head"><h3>船岡校</h3></div>
+          <div class="table-wrap">
+            <table class="tt">
+              <caption class="sr-only">船岡校 週間時間割</caption>
+              <thead>
+                <tr><th scope="col">学年</th><th scope="col" class="sun">日</th><th scope="col">月</th><th scope="col">火</th><th scope="col">水</th><th scope="col">木</th><th scope="col">金</th><th scope="col" class="sat">土</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><span class="grade grade-el">小学生</span></th>
+                  <!-- 日 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 月 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 火 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 水 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 木 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 金 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 土 --><td class="tt-none" aria-label="授業なし">-</td>
+                </tr>
+
+                <tr class="tt-row-break">
+                  <th scope="row"><span class="grade grade-jh">中学生</span></th>
+                  <!-- 日 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 月 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 火 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 水 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 木 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 金 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 土 --><td class="tt-none" aria-label="授業なし">-</td>
+                </tr>
+
+                <tr class="tt-row-break">
+                  <th scope="row"><span class="grade grade-hs">高校生</span></th>
+                  <!-- 日 --><td>
+                    <div class="slot slot-hs"><b>数学</b><span>19:00~22:00</span></div>
+                  </td>
+                  <!-- 月 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 火 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 水 --><td>
+                    <div class="slot slot-hs"><b>英語</b><span>19:00~22:00</span></div>
+                  </td>
+                  <!-- 木 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 金 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 土 --><td class="tt-none" aria-label="授業なし">-</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="scroll-hint">← 表は横にスクロールできます →</p>
+        </div>
+
+        <!-- TODO: 角田校の時間割 -->
+        <div class="tab-panel" id="tt-kakuda" role="tabpanel" aria-labelledby="tab-kakuda" tabindex="0">
+          <div class="tab-panel-head"><h3>角田校</h3></div>
+          <div class="table-wrap">
+            <table class="tt">
+              <caption class="sr-only">角田校 週間時間割</caption>
+              <thead>
+                <tr><th scope="col">学年</th><th scope="col" class="sun">日</th><th scope="col">月</th><th scope="col">火</th><th scope="col">水</th><th scope="col">木</th><th scope="col">金</th><th scope="col" class="sat">土</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><span class="grade grade-el">小学生</span></th>
+                  <!-- 日 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 月 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 火 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 水 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 木 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 金 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 土 --><td class="tt-none" aria-label="授業なし">-</td>
+                </tr>
+
+                <tr class="tt-row-break">
+                  <th scope="row"><span class="grade grade-jh">中学生</span></th>
+                  <!-- 日 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 月 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 火 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 水 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 木 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 金 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 土 --><td class="tt-none" aria-label="授業なし">-</td>
+                </tr>
+
+                <tr class="tt-row-break">
+                  <th scope="row"><span class="grade grade-hs">高校生</span></th>
+                  <!-- 日 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 月 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 火 --><td>
+                    <div class="slot slot-hs"><b>数学</b><span>19:00~22:00</span></div>
+                  </td>
+                  <!-- 水 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 木 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 金 --><td>
+                    <div class="slot slot-hs"><b>英語</b><span>19:00~22:00</span></div>
+                  </td>
+                  <!-- 土 --><td class="tt-none" aria-label="授業なし">-</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="scroll-hint">← 表は横にスクロールできます →</p>
+        </div>
+
+        <!-- TODO: 亘理校の時間割 -->
+        <div class="tab-panel" id="tt-watari" role="tabpanel" aria-labelledby="tab-watari" tabindex="0">
+          <div class="tab-panel-head"><h3>亘理校</h3></div>
+          <div class="table-wrap">
+            <table class="tt">
+              <caption class="sr-only">亘理校 週間時間割</caption>
+              <thead>
+                <tr><th scope="col">学年</th><th scope="col" class="sun">日</th><th scope="col">月</th><th scope="col">火</th><th scope="col">水</th><th scope="col">木</th><th scope="col">金</th><th scope="col" class="sat">土</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><span class="grade grade-el">小学生</span></th>
+                  <!-- 日 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 月 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 火 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 水 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 木 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 金 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 土 --><td class="tt-none" aria-label="授業なし">-</td>
+                </tr>
+
+                <tr class="tt-row-break">
+                  <th scope="row"><span class="grade grade-jh">中学生</span></th>
+                  <!-- 日 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 月 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 火 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 水 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 木 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 金 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 土 --><td class="tt-none" aria-label="授業なし">-</td>
+                </tr>
+
+                <tr class="tt-row-break">
+                  <th scope="row"><span class="grade grade-hs">高校生</span></th>
+                  <!-- 日 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 月 --><td>
+                    <div class="slot slot-hs"><b>数学</b><span>19:00~22:00</span></div>
+                  </td>
+                  <!-- 火 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 水 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 木 --><td>
+                    <div class="slot slot-hs"><b>英語</b><span>19:00~22:00</span></div>
+                  </td>
+                  <!-- 金 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 土 --><td class="tt-none" aria-label="授業なし">-</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="scroll-hint">← 表は横にスクロールできます →</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 注意事項 ===== -->
+  <!-- TODO: 振替・テスト対策の内容が実際の運用どおりか確認 -->
+  <section class="section">
+    <div class="container">
+      <div class="grid-2">
+        <div class="detail-item"><h3>授業の振替</h3><p>部活動の大会や学校行事で欠席する場合は、事前にご連絡ください。振替日程をご相談します。</p></div>
+        <div class="detail-item"><h3>定期テスト対策</h3><p>定期テストの2週間前からは、テスト対策に対応した授業を行います。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- layout:footer:start (共通部分: index.html で編集 → python3 tools/site.py sync) -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.svg" alt="" width="44" height="44">
+        <span class="brand-text"><span class="brand-sub">院生ゼミ</span><span class="brand-main">宮城スクールZ</span></span>
+      </a>
+      <p>小学生・中学生・高校生のための学習塾。船岡・角田・亘理の3校舎で、日々の学習や定期テスト対策から高校・大学受験までサポートします。</p>
+    </div>
+    <div>
+      <h2 class="footer-title">校舎案内</h2>
+      <!-- TODO: 電話番号 (表示と tel: の数字をそろえる) -->
+      <ul class="footer-list">
+        <li><a href="campus.html#funaoka">船岡校</a><span>電話 <a href="tel:0224000000" data-sync="tel-funaoka">0224-XX-XXXX</a></span></li>
+        <li><a href="campus.html#kakuda">角田校</a><span>電話 <a href="tel:0224000000" data-sync="tel-kakuda">0224-XX-XXXX</a></span></li>
+        <li><a href="campus.html#watari">亘理校</a><span>電話 <a href="tel:0223000000" data-sync="tel-watari">0223-XX-XXXX</a></span></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-title">メニュー</h2>
+      <ul class="footer-list">
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="courses.html">コース</a></li>
+        <li><a href="timetable.html">時間割</a></li>
+        <li><a href="statistics.html">実績</a></li>
+        <li><a href="campus.html">校舎案内</a></li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container"><small>&copy; <span data-year>2026</span> 院生ゼミ宮城スクールZ</small></div>
+  </div>
+</footer>
+<!-- layout:footer:end -->
+</body>
+</html>
