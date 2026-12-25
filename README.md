@@ -18,7 +18,7 @@ HTML / CSS / JavaScript のみで構成されており、ビルド作業は不�
 | `assets/js/main.js` | スマホ用メニュー、時間割タブ |
 | `assets/img/` | 画像 (現在は仮のフリー素材) |
 | `tools/site.py` | 保守用スクリプト (チェック・共通部分同期・画像サイズ更新、Python 3 のみ) |
-| `CLAUDE.md` / `GEMINI.md` | AIアシスタント向けの作業メモ (`GEMINI.md` はシンボリックリンク) |
+| `AGENTS.md` | AIアシスタント向けの作業メモ |
 
 ## 確認と公開
 

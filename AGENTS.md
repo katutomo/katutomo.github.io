@@ -1,7 +1,7 @@
 # 院生ゼミ宮城スクールZ website
 
 Plain HTML/CSS/JS static site (no build step, no dependencies except Google Fonts) for a cram school with three campuses in southern Miyagi (船岡・角田・亘理), hosted on GitHub Pages from the repo root (`insei`, served under `/insei/` unless a custom domain is set).
-`GEMINI.md` is a symlink to this file. Much content is still placeholder — run `python3 tools/site.py check` to see what remains.
+Much content is still placeholder — run `python3 tools/site.py check` to see what remains.
 
 ## Ground rules
 
