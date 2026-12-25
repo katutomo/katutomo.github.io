@@ -155,11 +155,11 @@
         <p class="section-lead">小学生・中学生・高校生を対象に、学年と目標に合わせたコースをご用意しています。</p>
       </header>
       <div class="grid-3">
-        <!-- TODO: 小学生コースの対象学年 (小◯~小◯) と紹介文を実際の内容に -->
+        <!-- TODO: 小学生コースの紹介文を実際の内容に確認 -->
         <article class="card course-card">
           <div class="card-media"><img src="assets/img/course-elementary.jpg" alt="小学生コースのノートと色鉛筆" width="1600" height="1065" loading="lazy" data-stock></div>
           <div class="card-body">
-            <div class="tags"><span class="tag tag-el">小学生</span><span class="tag">小◯~小◯</span></div>
+            <div class="tags"><span class="tag tag-el">小学生</span><span class="tag">小1~小6</span></div>
             <h3>小学生コース</h3>
             <p>学校の授業の理解を確かなものにし、家庭学習の習慣と、中学校の学習につながる基礎学力を育てます。</p>
             <div class="card-foot"><a class="link-arrow" href="courses.html#elementary">詳しく見る</a></div>
@@ -187,35 +187,48 @@
     </div>
   </section>
 
-  <!-- ===== Statistics teaser ===== -->
+  <!-- ===== Results teaser ===== -->
   <section class="section">
     <div class="container">
       <header class="section-head split-head">
-        <h2>数字で見る院生ゼミ</h2>
-        <p class="section-lead">生徒たちががんばった結果を、数字でご紹介します。</p>
+        <h2>主な合格実績</h2>
+        <p class="section-lead">国立大学・難関私立大学、県内の進学校をはじめ、多くの生徒が志望校に合格しています。</p>
       </header>
-      <!-- TODO: 実際の数値に差し替え後、badge-sample を削除 (statistics.html の同じ data-sync の値とそろえる) -->
-      <div class="stats">
-        <div class="stat">
-          <span class="badge-sample">サンプル</span>
-          <p class="stat-label">第一志望校 合格率</p>
-          <p class="stat-value" data-sync="stat-pass-rate">94<small>%</small></p>
-          <p class="stat-note">2026年度 受験生</p>
+      <div class="results-grid">
+        <div class="result-group">
+          <div class="result-head">
+            <span class="tag tag-hs">大学入試</span>
+            <h3>主な合格大学</h3>
+          </div>
+          <ul class="result-list">
+            <li><strong>東北大学</strong><span>国立 / 経済学部・工学部</span></li>
+            <li><strong>山形大学</strong><span>国立 / 医学部医学科</span></li>
+            <li><strong>旭川医科大学</strong><span>国立</span></li>
+            <li><strong>筑波大学</strong><span>国立</span></li>
+            <li><strong>東京理科大学</strong><span>私立</span></li>
+            <li><strong>青山学院大学</strong><span>私立</span></li>
+            <li><strong>中央大学</strong><span>私立</span></li>
+          </ul>
+          <p class="result-more">ほか 埼玉大学・新潟大学・宮城教育大学・東北学院大学 など</p>
         </div>
-        <div class="stat">
-          <span class="badge-sample">サンプル</span>
-          <p class="stat-label">合格者数 (延べ)</p>
-          <p class="stat-value" data-sync="stat-passers">86<small>名</small></p>
-          <p class="stat-note">高校入試・大学入試の合計</p>
-        </div>
-        <div class="stat">
-          <span class="badge-sample">サンプル</span>
-          <p class="stat-label">定期テストの得点アップ</p>
-          <p class="stat-value" data-sync="stat-score-up">+18<small>点</small></p>
-          <p class="stat-note">入塾3か月後・1教科あたりの平均</p>
+        <div class="result-group">
+          <div class="result-head">
+            <span class="tag tag-jh">高校・高専入試</span>
+            <h3>主な合格校</h3>
+          </div>
+          <ul class="result-list">
+            <li><strong>仙台第一高校</strong><span>県立</span></li>
+            <li><strong>宮城第一高校</strong><span>県立</span></li>
+            <li><strong>仙台二華高校</strong><span>県立</span></li>
+            <li><strong>仙台三桜高校</strong><span>県立</span></li>
+            <li><strong>仙台南高校</strong><span>県立</span></li>
+            <li><strong>仙台向山高校</strong><span>県立</span></li>
+            <li><strong>仙台高専</strong><span>国立</span></li>
+          </ul>
+          <p class="result-more">ほか 宮城野高校・白石高校・角田高校・東北学院高校 など</p>
         </div>
       </div>
-      <p class="mt-m"><a class="link-arrow" href="statistics.html">実績をもっと見る</a></p>
+      <p class="mt-m"><a class="link-arrow" href="statistics.html">すべての合格校を見る</a></p>
     </div>
   </section>
 
@@ -226,7 +239,6 @@
         <h2>3つの校舎</h2>
         <p class="section-lead">通いやすい校舎をお選びください。どの校舎でも同じカリキュラムで学べます。</p>
       </header>
-      <!-- TODO: 住所・最寄り駅の徒歩分数 -->
       <div class="grid-3">
         <article class="card campus-card">
           <figure class="card-media">
@@ -237,8 +249,8 @@
           <div class="card-body">
             <h3>船岡校</h3>
             <dl class="info-list">
-              <dt>所在地</dt><dd>柴田郡柴田町船岡</dd>
-              <dt>最寄り駅</dt><dd>JR船岡駅 徒歩◯分</dd>
+              <dt>所在地</dt><dd>柴田町船岡中央 1-2-6</dd>
+              <dt>最寄り駅</dt><dd>JR船岡駅 徒歩1分</dd>
             </dl>
             <div class="card-foot">
               <a class="btn btn-ghost btn-sm" href="campus.html#funaoka">校舎詳細</a>
@@ -255,8 +267,8 @@
           <div class="card-body">
             <h3>角田校</h3>
             <dl class="info-list">
-              <dt>所在地</dt><dd>角田市角田</dd>
-              <dt>最寄り駅</dt><dd>阿武隈急行 角田駅 徒歩◯分</dd>
+              <dt>所在地</dt><dd>角田市角田字町 165</dd>
+              <dt>最寄り駅</dt><dd>阿武隈急行 角田駅 徒歩10分</dd>
             </dl>
             <div class="card-foot">
               <a class="btn btn-ghost btn-sm" href="campus.html#kakuda">校舎詳細</a>
@@ -273,8 +285,8 @@
           <div class="card-body">
             <h3>亘理校</h3>
             <dl class="info-list">
-              <dt>所在地</dt><dd>亘理郡亘理町</dd>
-              <dt>最寄り駅</dt><dd>JR亘理駅 徒歩◯分</dd>
+              <dt>所在地</dt><dd>亘理町字中町 22</dd>
+              <dt>最寄り駅</dt><dd>JR亘理駅 徒歩10分</dd>
             </dl>
             <div class="card-foot">
               <a class="btn btn-ghost btn-sm" href="campus.html#watari">校舎詳細</a>
@@ -328,14 +340,17 @@
         <span class="brand-text"><span class="brand-sub">院生ゼミ</span><span class="brand-main">宮城スクールZ</span></span>
       </a>
       <p>小学生・中学生・高校生のための学習塾。船岡・角田・亘理の3校舎で、日々の学習や定期テスト対策から高校・大学受験までサポートします。</p>
+      <p class="footer-tel">
+        <span>お問い合わせ (3校舎共通)</span>
+        <a href="tel:0120293930" data-sync="tel-main">0120-29-3930</a>
+      </p>
     </div>
     <div>
       <h2 class="footer-title">校舎案内</h2>
-      <!-- TODO: 電話番号 (表示と tel: の数字をそろえる) -->
       <ul class="footer-list">
-        <li><a href="campus.html#funaoka">船岡校</a><span>電話 <a href="tel:0224000000" data-sync="tel-funaoka">0224-XX-XXXX</a></span></li>
-        <li><a href="campus.html#kakuda">角田校</a><span>電話 <a href="tel:0224000000" data-sync="tel-kakuda">0224-XX-XXXX</a></span></li>
-        <li><a href="campus.html#watari">亘理校</a><span>電話 <a href="tel:0223000000" data-sync="tel-watari">0223-XX-XXXX</a></span></li>
+        <li><a href="campus.html#funaoka">船岡校</a><span>柴田町船岡中央 1-2-6</span></li>
+        <li><a href="campus.html#kakuda">角田校</a><span>角田市角田字町 165</span></li>
+        <li><a href="campus.html#watari">亘理校</a><span>亘理町字中町 22</span></li>
       </ul>
     </div>
     <div>

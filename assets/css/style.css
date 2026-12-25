@@ -461,10 +461,6 @@ a:hover > .arrow::after, .arrow:hover::after { transform: translateX(3px); }
   background: var(--c-surface);
   font-size: .72rem; line-height: 1.5; color: var(--c-muted); text-align: right; letter-spacing: .02em;
 }
-.media-note {
-  margin: 8px 0 0;
-  font-size: .76rem; line-height: 1.55; color: var(--c-muted);
-}
 .card-body { display: flex; flex-direction: column; flex: 1; padding: 22px 24px 24px; }
 .card-body h3 { font-size: 1.16rem; margin-bottom: .45em; }
 .card-body p { color: var(--c-muted); font-size: .93rem; }
@@ -543,6 +539,50 @@ a:hover > .arrow::after, .arrow:hover::after { transform: translateX(3px); }
 }
 .stat .badge-sample { display: table; margin-bottom: 8px; }
 
+/* Featured results (index: 主な合格実績) */
+.results-grid {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px;
+  background: var(--c-border);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.result-group {
+  display: flex; flex-direction: column;
+  padding: 26px 28px 24px;
+  background: var(--c-white);
+}
+.result-head {
+  display: flex; align-items: center; gap: 10px;
+  margin-bottom: 16px;
+}
+.result-head h3 { margin: 0; font-size: 1.06rem; }
+.result-list {
+  list-style: none;
+  border-top: 1px solid var(--c-border-strong);
+}
+.result-list li {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 12px;
+  padding: 11px 2px;
+  border-bottom: 1px solid var(--c-border);
+}
+.result-list strong {
+  font-family: var(--font-head); font-size: 1.1rem; font-weight: 700;
+  letter-spacing: .03em; color: var(--c-primary-900);
+  font-feature-settings: "palt";
+}
+.result-list span {
+  font-size: .8rem; font-weight: 500; color: var(--c-muted);
+}
+.result-more {
+  margin: 14px 0 0;
+  font-size: .84rem; color: var(--c-muted);
+}
+@media (max-width: 760px) {
+  .results-grid { grid-template-columns: 1fr; }
+  .result-group { padding: 22px 20px; }
+}
+
 /* 9. Tables & timetable --------------------------------------------------- */
 .table-wrap {
   overflow-x: auto;
@@ -561,6 +601,9 @@ a:hover > .arrow::after, .arrow:hover::after { transform: translateX(3px); }
 .table-wide { min-width: 640px; }  /* wide tables scroll sideways on phones instead of squashing */
 .table .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .table-note { margin-top: 12px; font-size: .84rem; color: var(--c-muted); }
+.table-schools th:first-child,
+.table-schools td:first-child { width: 5.5em; white-space: nowrap; }
+.table-schools tbody td:first-child { font-size: .86rem; font-weight: 700; color: var(--c-muted); }
 
 /* Compact specification table (courses) */
 .split .table {
@@ -767,11 +810,6 @@ a:hover > .arrow::after, .arrow:hover::after { transform: translateX(3px); }
   background: transparent;
 }
 .campus-actions { padding-top: 0; }
-.campus-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
-.campus-photos img {
-  width: 100%; aspect-ratio: 3 / 2; object-fit: cover;
-  border-radius: var(--radius-sm); border: 1px solid var(--c-border);
-}
 
 .jump-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
 
@@ -796,6 +834,37 @@ a:hover > .arrow::after, .arrow:hover::after { transform: translateX(3px); }
 .contact-card .tel:hover { color: var(--c-accent); }
 .contact-card small { display: block; color: var(--c-muted); }
 
+.contact-main {
+  display: grid; grid-template-columns: auto 1fr; gap: 20px 44px; align-items: center;
+  padding: 32px 36px;
+  background: var(--c-white); border: 1px solid var(--c-border);
+  border-radius: var(--radius);
+}
+.contact-kicker {
+  margin: 0 0 6px;
+  font-size: .82rem; font-weight: 700; letter-spacing: .04em; color: var(--c-muted);
+}
+.contact-main .tel {
+  display: inline-block;
+  font-family: var(--font-head); font-size: clamp(1.85rem, 3.2vw, 2.35rem); font-weight: 700;
+  line-height: 1.2; text-decoration: none; color: var(--c-primary-900);
+  font-variant-numeric: tabular-nums; letter-spacing: .04em;
+}
+.contact-main .tel:hover { color: var(--c-accent); }
+.contact-hours {
+  margin: 8px 0 0;
+  font-size: .88rem; color: var(--c-muted);
+}
+.contact-meta {
+  padding-left: 36px;
+  border-left: 1px solid var(--c-border);
+  color: var(--c-muted); font-size: .94rem;
+}
+@media (max-width: 780px) {
+  .contact-main { grid-template-columns: 1fr; gap: 20px; padding: 24px 22px; }
+  .contact-meta { padding-left: 0; padding-top: 18px; border-left: 0; border-top: 1px solid var(--c-border); }
+}
+
 /* 12. Footer -------------------------------------------------------------- */
 .site-footer {
   padding-top: 56px;
@@ -810,6 +879,16 @@ a:hover > .arrow::after, .arrow:hover::after { transform: translateX(3px); }
 .footer-brand .brand-main { color: var(--c-bg); }
 .footer-brand .brand-sub { color: #a7b4c8; }
 .footer-brand p { max-width: 26em; color: #b8c3d4; font-size: .88rem; }
+.footer-tel {
+  margin-top: 18px; padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, .14);
+}
+.footer-tel span { display: block; font-size: .78rem; color: #a3b2c7; letter-spacing: .04em; }
+.footer-tel a {
+  display: inline-block; margin-top: 2px;
+  font-size: 1.24rem; font-weight: 700; letter-spacing: .04em;
+  font-variant-numeric: tabular-nums; color: var(--c-bg);
+}
 .footer-title {
   margin-bottom: 14px; padding-bottom: 8px;
   border-bottom: 1px solid rgba(255, 255, 255, .14);

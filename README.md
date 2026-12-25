@@ -10,9 +10,9 @@ HTML / CSS / JavaScript のみで構成されており、ビルド作業は不�
 | `index.html` | ホーム (特長・コース・校舎・実績・お知らせ) |
 | `courses.html` | コース案内 (小学生・中学生・高校生、指導形式、料金、季節講習) |
 | `timetable.html` | 時間割 (授業時間の目安 + 校舎別の週間時間割) |
-| `statistics.html` | 実績 (主な数値・主な合格校) |
+| `statistics.html` | 実績 (主な合格校) |
 | `campus.html` | 校舎案内 (所在地・アクセス・地図) |
-| `contact.html` | 無料体験・お問い合わせ (流れ・電話・メール・FAQ) |
+| `contact.html` | 無料体験・お問い合わせ (流れ・電話・FAQ) |
 | `404.html` | ページが見つからないときの表示 |
 | `assets/css/style.css` | デザイン全体 (色・フォントは先頭の `:root` で管理) |
 | `assets/js/main.js` | スマホ用メニュー、時間割タブ |
@@ -45,8 +45,8 @@ python3 tools/site.py check
 
 主な注意点:
 
-- **実績 (`statistics.html` / `index.html`)**: 数値・学校名はすべてサンプルです。実データに差し替えたら `<p class="notice">` と各 `<span class="badge-sample">` を削除してください (延べ人数か実人数かを明記し、事実に基づく数値のみ掲載)。
-- **校舎情報・連絡先**: 電話番号は表示と `tel:` の数字をそろえてください (フッターは `index.html` で編集して `sync`)。外観の Google ストリートビュー (`<iframe class="streetview">`) は `index.html` と `campus.html` の2か所を同じ `src` にします。地図 (`<iframe class="map">`) の差し替え方法は `campus.html` 内のコメントを参照してください。
+- **実績 (`statistics.html` / `index.html`)**: 合格校を追加・変更する場合は、`index.html` の抜粋と `statistics.html` の一覧を整合させてください。
+- **校舎情報・連絡先**: 電話番号 (`data-sync="tel-main"`) は3校舎共通です (フッターは `index.html` で編集して `sync`)。外観の Google ストリートビュー (`<iframe class="streetview">`) は `index.html` と `campus.html` の2か所を同じ `src` にします。地図 (`<iframe class="map">`) の差し替え方法は `campus.html` 内のコメントを参照してください。
 - **コース・時間割・料金・お知らせ**: 小学生コース・料金・時間割・FAQ にある `◯` の空欄と、`index.html` のお知らせ (「サンプル」タグ) を実際の内容に更新してください。時間割の書き方は `timetable.html` 内のコメントを参照してください。
 - **公開URL確定後**: 各ページの `<head>` に `og:url` と `og:image` (絶対URL) を追加し、`404.html` の `<head>` には `<base href="/insei/">` (独自ドメインなら `/`) を追加してください。
 
@@ -56,7 +56,7 @@ python3 tools/site.py check
 
 1. 写真を縮小し、位置情報などのメタデータを削除して**同じファイル名に上書き**します (ImageMagick の例):
    `magick 元の写真.jpg -auto-orient -resize '2000x2000>' -strip -quality 82 assets/img/hero.jpg`
-2. 該当するすべての `<img>` から `data-stock` を削除し、不要になった「※ 教室・自習室の写真はイメージです。」の注記も削除します。
+2. 該当するすべての `<img>` から `data-stock` を削除します。
 3. 画像サイズを反映し、チェックを実行します:
 
 ```sh
@@ -68,7 +68,6 @@ python3 tools/site.py check
 |---|---|---|
 | `hero` | ホーム最上部 | 4:3 |
 | `course-elementary` / `course-junior` / `course-senior` | ホーム・コース案内 | 3:2 |
-| `campus-◯◯-classroom` / `campus-◯◯-study` | 校舎案内 (教室・自習室) | 3:2 |
 | `stats` | 実績ページ | 3:2 |
 | `consult` | お問い合わせページ | 3:2 |
 | `logo` / `favicon` | ロゴ・ファビコン (SVG。PNG 等に替える場合は同名ファイルを置いて `images` を実行) | 1:1 |
