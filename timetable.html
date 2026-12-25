@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>時間割 | 院生ゼミ宮城スクールZ</title>
-<meta name="description" content="院生ゼミ宮城スクールZの時間割。船岡校・角田校・亘理校の小学生・中学生・高校生の授業時間の目安と週間時間割。">
+<meta name="description" content="院生ゼミ宮城スクールZの時間割。船岡校・角田校・亘理校の小学生・中学生・高校生の週間時間割。">
 <meta name="theme-color" content="#183153">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="院生ゼミ宮城スクールZ">
 <meta property="og:title" content="時間割 | 院生ゼミ宮城スクールZ">
-<meta property="og:description" content="院生ゼミ宮城スクールZの時間割。船岡校・角田校・亘理校の小学生・中学生・高校生の授業時間の目安と週間時間割。">
+<meta property="og:description" content="院生ゼミ宮城スクールZの時間割。船岡校・角田校・亘理校の小学生・中学生・高校生の週間時間割。">
 <meta property="og:locale" content="ja_JP">
 <!-- TODO: 公開URLが決まったら og:url と og:image (画像の絶対URL) を追加 -->
 <!-- layout:head:start (共通部分: index.html で編集 → python3 tools/site.py sync) -->
@@ -54,7 +54,7 @@
     <div class="container">
       <nav class="breadcrumb" aria-label="パンくずリスト"><ol><li><a href="index.html">ホーム</a></li><li aria-current="page">時間割</li></ol></nav>
       <h1>時間割</h1>
-      <p class="page-lead">授業時間の目安と、校舎ごとの週間時間割です。部活動や学校行事との両立もご相談ください。</p>
+      <p class="page-lead">校舎ごとの週間時間割です。部活動や学校行事との両立もご相談ください。</p>
     </div>
   </section>
 
@@ -66,7 +66,7 @@
                   同じ日に授業が複数ある場合は <div class="slot …">…</div> を続けて並べます。
                   学年を分ける場合は <b>中1 数学</b> のように科目の前に学年を付けます。
        授業なし: <td class="tt-none" aria-label="授業なし">-</td> -->
-  <section class="section section-alt">
+  <section class="section">
     <div class="container">
       <header class="section-head">
         <h2>校舎別 週間時間割</h2>
@@ -86,7 +86,6 @@
           <button class="tab" type="button" role="tab" id="tab-watari" aria-controls="tt-watari" aria-selected="false">亘理校</button>
         </div>
 
-        <!-- TODO: 船岡校の時間割 -->
         <div class="tab-panel" id="tt-funaoka" role="tabpanel" aria-labelledby="tab-funaoka" tabindex="0">
           <div class="tab-panel-head"><h3>船岡校</h3></div>
           <div class="table-wrap">
@@ -98,10 +97,14 @@
               <tbody>
                 <tr>
                   <th scope="row"><span class="grade grade-el">小学生</span></th>
-                  <!-- 日 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 日 --><td>
+                    <div class="slot slot-el"><b>算数・国語・英語</b><span>16:00~19:00</span></div>
+                  </td>
                   <!-- 月 --><td class="tt-none" aria-label="授業なし">-</td>
                   <!-- 火 --><td class="tt-none" aria-label="授業なし">-</td>
-                  <!-- 水 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 水 --><td>
+                    <div class="slot slot-el"><b>算数・国語・英語</b><span>16:00~19:00</span></div>
+                  </td>
                   <!-- 木 --><td class="tt-none" aria-label="授業なし">-</td>
                   <!-- 金 --><td class="tt-none" aria-label="授業なし">-</td>
                   <!-- 土 --><td class="tt-none" aria-label="授業なし">-</td>
@@ -109,10 +112,14 @@
 
                 <tr class="tt-row-break">
                   <th scope="row"><span class="grade grade-jh">中学生</span></th>
-                  <!-- 日 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 日 --><td>
+                    <div class="slot slot-jh"><b>5教科</b><span>19:00~22:00</span></div>
+                  </td>
                   <!-- 月 --><td class="tt-none" aria-label="授業なし">-</td>
                   <!-- 火 --><td class="tt-none" aria-label="授業なし">-</td>
-                  <!-- 水 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 水 --><td>
+                    <div class="slot slot-jh"><b>5教科</b><span>19:00~22:00</span></div>
+                  </td>
                   <!-- 木 --><td class="tt-none" aria-label="授業なし">-</td>
                   <!-- 金 --><td class="tt-none" aria-label="授業なし">-</td>
                   <!-- 土 --><td class="tt-none" aria-label="授業なし">-</td>
@@ -138,7 +145,6 @@
           <p class="scroll-hint">← 表は横にスクロールできます →</p>
         </div>
 
-        <!-- TODO: 角田校の時間割 -->
         <div class="tab-panel" id="tt-kakuda" role="tabpanel" aria-labelledby="tab-kakuda" tabindex="0">
           <div class="tab-panel-head"><h3>角田校</h3></div>
           <div class="table-wrap">
@@ -152,10 +158,14 @@
                   <th scope="row"><span class="grade grade-el">小学生</span></th>
                   <!-- 日 --><td class="tt-none" aria-label="授業なし">-</td>
                   <!-- 月 --><td class="tt-none" aria-label="授業なし">-</td>
-                  <!-- 火 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 火 --><td>
+                    <div class="slot slot-el"><b>算数・国語・英語</b><span>16:00~19:00</span></div>
+                  </td>
                   <!-- 水 --><td class="tt-none" aria-label="授業なし">-</td>
                   <!-- 木 --><td class="tt-none" aria-label="授業なし">-</td>
-                  <!-- 金 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 金 --><td>
+                    <div class="slot slot-el"><b>算数・国語・英語</b><span>16:00~19:00</span></div>
+                  </td>
                   <!-- 土 --><td class="tt-none" aria-label="授業なし">-</td>
                 </tr>
 
@@ -163,10 +173,14 @@
                   <th scope="row"><span class="grade grade-jh">中学生</span></th>
                   <!-- 日 --><td class="tt-none" aria-label="授業なし">-</td>
                   <!-- 月 --><td class="tt-none" aria-label="授業なし">-</td>
-                  <!-- 火 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 火 --><td>
+                    <div class="slot slot-jh"><b>5教科</b><span>19:00~22:00</span></div>
+                  </td>
                   <!-- 水 --><td class="tt-none" aria-label="授業なし">-</td>
                   <!-- 木 --><td class="tt-none" aria-label="授業なし">-</td>
-                  <!-- 金 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 金 --><td>
+                    <div class="slot slot-jh"><b>5教科</b><span>19:00~22:00</span></div>
+                  </td>
                   <!-- 土 --><td class="tt-none" aria-label="授業なし">-</td>
                 </tr>
 
@@ -190,7 +204,6 @@
           <p class="scroll-hint">← 表は横にスクロールできます →</p>
         </div>
 
-        <!-- TODO: 亘理校の時間割 -->
         <div class="tab-panel" id="tt-watari" role="tabpanel" aria-labelledby="tab-watari" tabindex="0">
           <div class="tab-panel-head"><h3>亘理校</h3></div>
           <div class="table-wrap">
@@ -203,10 +216,14 @@
                 <tr>
                   <th scope="row"><span class="grade grade-el">小学生</span></th>
                   <!-- 日 --><td class="tt-none" aria-label="授業なし">-</td>
-                  <!-- 月 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 月 --><td>
+                    <div class="slot slot-el"><b>算数・国語・英語</b><span>16:00~19:00</span></div>
+                  </td>
                   <!-- 火 --><td class="tt-none" aria-label="授業なし">-</td>
                   <!-- 水 --><td class="tt-none" aria-label="授業なし">-</td>
-                  <!-- 木 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 木 --><td>
+                    <div class="slot slot-el"><b>算数・国語・英語</b><span>16:00~19:00</span></div>
+                  </td>
                   <!-- 金 --><td class="tt-none" aria-label="授業なし">-</td>
                   <!-- 土 --><td class="tt-none" aria-label="授業なし">-</td>
                 </tr>
@@ -214,10 +231,14 @@
                 <tr class="tt-row-break">
                   <th scope="row"><span class="grade grade-jh">中学生</span></th>
                   <!-- 日 --><td class="tt-none" aria-label="授業なし">-</td>
-                  <!-- 月 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 月 --><td>
+                    <div class="slot slot-jh"><b>5教科</b><span>19:00~22:00</span></div>
+                  </td>
                   <!-- 火 --><td class="tt-none" aria-label="授業なし">-</td>
                   <!-- 水 --><td class="tt-none" aria-label="授業なし">-</td>
-                  <!-- 木 --><td class="tt-none" aria-label="授業なし">-</td>
+                  <!-- 木 --><td>
+                    <div class="slot slot-jh"><b>5教科</b><span>19:00~22:00</span></div>
+                  </td>
                   <!-- 金 --><td class="tt-none" aria-label="授業なし">-</td>
                   <!-- 土 --><td class="tt-none" aria-label="授業なし">-</td>
                 </tr>
@@ -247,7 +268,7 @@
 
   <!-- ===== 注意事項 ===== -->
   <!-- TODO: テスト対策の内容が実際の運用どおりか確認 -->
-  <section class="section">
+  <section class="section section-alt">
     <div class="container">
       <div class="detail-item"><h3>定期テスト対策</h3><p>定期テストの2週間前からは、テスト対策に対応した授業を行います。</p></div>
     </div>

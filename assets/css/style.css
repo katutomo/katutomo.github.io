@@ -1,7 +1,7 @@
 /* ==========================================================================
    院生ゼミ宮城スクールZ — style.css
    1. Tokens  2. Base  3. Header/Nav  4. Buttons  5. Hero  6. Sections
-   7. Features, cards & grids  8. Stats  9. Tables & timetable  10. Tabs
+   7. Features, cards & grids  8. Results  9. Tables & timetable  10. Tabs
    11. Misc components  12. Footer  13. Utilities
    ========================================================================== */
 
@@ -305,8 +305,6 @@ a:hover > .arrow::after, .arrow:hover::after { transform: translateX(3px); }
 
 /* 6. Sections ------------------------------------------------------------- */
 .section { padding: 72px 0; }
-.section-first { padding-top: 44px; }
-.section-first > .container > .notice { margin-bottom: 36px; }
 .section-alt { background: var(--c-surface); border-top: 1px solid var(--c-border); border-bottom: 1px solid var(--c-border); }
 .section:not(.section-alt) + .section:not(.section-alt) { padding-top: 0; }
 
@@ -509,35 +507,13 @@ a:hover > .arrow::after, .arrow:hover::after { transform: translateX(3px); }
 .info-list dd { margin: 0; }
 .campus-card .card-foot { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--c-border); }
 
-/* 8. Stats ---------------------------------------------------------------- */
-.stats {
-  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 1px;
-  background: var(--c-border);
-  border: 1px solid var(--c-border);
-  border-radius: var(--radius);
-  overflow: hidden;
-}
-.stat {
-  padding: 24px 22px 22px;
-  background: var(--c-white);
-}
-.stat-label { margin: 0; font-size: .86rem; font-weight: 700; color: var(--c-muted); letter-spacing: .02em; }
-.stat-value {
-  margin: 10px 0 6px;
-  font-family: var(--font-head); font-size: clamp(2.25rem, 3.4vw, 2.85rem); font-weight: 700;
-  line-height: 1.1; color: var(--c-primary-900); letter-spacing: .01em;
-  font-variant-numeric: tabular-nums;
-}
-.stat-value small { margin-left: 4px; font-family: var(--font-body); font-size: .92rem; font-weight: 500; color: var(--c-muted); }
-.stat-note { margin: 0; font-size: .8rem; color: var(--c-muted); }
-
+/* 8. Results -------------------------------------------------------------- */
 .badge-sample {
   display: inline-block; padding: 1px 7px; border-radius: 2px;
   border: 1px solid var(--c-warn-border); background: var(--c-warn-bg); color: var(--c-warn-text);
   font-family: var(--font-body); font-size: .68rem; font-weight: 700; line-height: 1.7;
   letter-spacing: .04em; white-space: nowrap; vertical-align: middle;
 }
-.stat .badge-sample { display: table; margin-bottom: 8px; }
 
 /* Featured results (index: 主な合格実績) */
 .results-grid {
@@ -814,26 +790,6 @@ a:hover > .arrow::after, .arrow:hover::after { transform: translateX(3px); }
 .jump-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
 
 /* Contact */
-.contact-card {
-  padding: 22px 24px;
-  background: var(--c-white); border: 1px solid var(--c-border);
-  border-radius: var(--radius);
-}
-.contact-card h3 { font-size: 1.08rem; margin-bottom: .2em; }
-.contact-card .tel {
-  display: inline-block; margin: 8px 0 4px;
-  font-size: 1.35rem; font-weight: 700;
-  text-decoration: none; color: var(--c-primary-900);
-  font-variant-numeric: tabular-nums; letter-spacing: .03em;
-}
-.contact-card .tel::before {
-  content: "電話"; display: inline-block; margin-right: 8px;
-  font-size: .74rem; font-weight: 700; letter-spacing: .06em;
-  color: var(--c-muted); vertical-align: .12em;
-}
-.contact-card .tel:hover { color: var(--c-accent); }
-.contact-card small { display: block; color: var(--c-muted); }
-
 .contact-main {
   display: grid; grid-template-columns: auto 1fr; gap: 20px 44px; align-items: center;
   padding: 32px 36px;

@@ -9,7 +9,7 @@ HTML / CSS / JavaScript のみで構成されており、ビルド作業は不�
 |---|---|
 | `index.html` | ホーム (特長・コース・校舎・実績・お知らせ) |
 | `courses.html` | コース案内 (小学生・中学生・高校生、指導形式、料金、季節講習) |
-| `timetable.html` | 時間割 (授業時間の目安 + 校舎別の週間時間割) |
+| `timetable.html` | 時間割 (校舎別の週間時間割) |
 | `statistics.html` | 実績 (主な合格校) |
 | `campus.html` | 校舎案内 (所在地・アクセス・地図) |
 | `contact.html` | 無料体験・お問い合わせ (流れ・電話・FAQ) |
@@ -47,7 +47,7 @@ python3 tools/site.py check
 
 - **実績 (`statistics.html` / `index.html`)**: 合格校を追加・変更する場合は、`index.html` の抜粋と `statistics.html` の一覧を整合させてください。
 - **校舎情報・連絡先**: 電話番号 (`data-sync="tel-main"`) は3校舎共通です (フッターは `index.html` で編集して `sync`)。外観の Google ストリートビュー (`<iframe class="streetview">`) は `index.html` と `campus.html` の2か所を同じ `src` にします。地図 (`<iframe class="map">`) の差し替え方法は `campus.html` 内のコメントを参照してください。
-- **コース・時間割・料金・お知らせ**: 小学生コース・料金・時間割・FAQ にある `◯` の空欄と、`index.html` のお知らせ (「サンプル」タグ) を実際の内容に更新してください。時間割の書き方は `timetable.html` 内のコメントを参照してください。
+- **コース・お知らせ・FAQ**: 各ページの `TODO` コメント箇所、FAQ にある `◯` の空欄、`index.html` のお知らせ (「サンプル」タグ) を実際の内容に更新してください。時間割の書き方は `timetable.html` 内のコメントを参照してください。
 - **公開URL確定後**: 各ページの `<head>` に `og:url` と `og:image` (絶対URL) を追加し、`404.html` の `<head>` には `<base href="/insei/">` (独自ドメインなら `/`) を追加してください。
 
 ### 画像の差し替え
